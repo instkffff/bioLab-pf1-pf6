@@ -21,7 +21,7 @@ function dataSum(node, groupF, groupS) {
         }
     }
     
-    return Math.min(sum + 10000, 20000)
+    return Math.min(sum + 7000, 20000)
 }
 
 /* console.log(dataSum('CONSOLE', 'PF1W', 'PF1S')) */
