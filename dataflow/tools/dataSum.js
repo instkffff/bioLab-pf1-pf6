@@ -15,7 +15,7 @@ function dataSum(node, groupF, groupS) {
     if (groupF === 'PF1W') {
         basePower = 7000
     } else if (groupF === 'PF2W') {
-        basePower = 10000
+        basePower = 7000
     } else if (groupF === 'PF3W') {
         basePower = 10000
     } else if (groupF === 'PF4W') {
