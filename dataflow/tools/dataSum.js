@@ -9,6 +9,22 @@ function dataSum(node, groupF, groupS) {
     const powerData = JSON.parse(rowPower.value)
     
     let sum = 0
+
+    let basePower = 0
+
+    if (groupF === 'PF1W') {
+        basePower = 7000
+    } else if (groupF === 'PF2W') {
+        basePower = 10000
+    } else if (groupF === 'PF3W') {
+        basePower = 10000
+    } else if (groupF === 'PF4W') {
+        basePower = 10000
+    } else if (groupF === 'PF5W') {
+        basePower = 10000
+    } else if (groupF === 'PF6W') {
+        basePower = 10000
+    } 
     
     // 遍历 1 到 40 的键对应位置
     for (let i = 1; i <= 40; i++) {
@@ -21,7 +37,7 @@ function dataSum(node, groupF, groupS) {
         }
     }
     
-    return Math.min(sum + 7000, 20000)
+    return Math.min(sum + basePower, 20000)
 }
 
 /* console.log(dataSum('CONSOLE', 'PF1W', 'PF1S')) */

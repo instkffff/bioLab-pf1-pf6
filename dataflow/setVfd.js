@@ -8,7 +8,23 @@ function setFlow(groupF, groupS, tagF, tagK) {
 
     let power;
 
-    if (windSum > 7000) {
+    let basePower = 0
+
+    if (tagF === 'F1') {
+        basePower = 7000
+    } else if (tagF === 'F2') {
+        basePower = 10000
+    } else if (tagF === 'F3') {
+        basePower = 10000
+    } else if (tagF === 'F4') {
+        basePower = 10000
+    } else if (tagF === 'F5') {
+        basePower = 10000
+    } else if (tagF === 'F6') {
+        basePower = 10000
+    } 
+
+    if (windSum > basePower) {
         power = 1
     } else {
         power = 0
