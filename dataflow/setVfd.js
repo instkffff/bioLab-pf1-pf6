@@ -17,7 +17,7 @@ function setFlow(groupF, groupS, tagF, tagK) {
     } else if (tagF === 'F3') {
         basePower = 10000
     } else if (tagF === 'F4') {
-        basePower = 0
+        basePower = 4000
     } else if (tagF === 'F5') {
         basePower = 10000
     } else if (tagF === 'F6') {
